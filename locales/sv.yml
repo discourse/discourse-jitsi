@@ -5,6 +5,15 @@
 # https://translate.discourse.org/
 
 sv:
+  composer_title: Discourse Jitsi
+  room_label: Jitsi-rums-ID
+  button_text_label: Knapptext
+  launch_jitsi: Starta videomöte
   modal:
+    room_field_description: Ange ett ID för rummet (eller lämna fältet tomt för att skapa ett slumpmässigt ID).
+    insert: Infoga
+    cancel: Avbryt
+    title: Lägg till Jitsi-integration
+    iframe_title: Visa mötet inbäddat på
     mobile_iframe: mobil
-    desktop_iframe: skrivbord
+    desktop_iframe: dator
